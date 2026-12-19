@@ -476,7 +476,7 @@ app.post("/api/kernel/query", async (req: Request, res: Response) => {
 // ----------------------------------------------------
 // LOCAL DEV BINDINGS ONLY (Safely bypassed on Vercel)
 // ----------------------------------------------------
-if (!process.env.VERCEL) {
+if (!process.env.VERCEL && process.env.NODE_ENV !== "test") {
   (async () => {
     try {
       if (process.env.NODE_ENV !== "production") {
