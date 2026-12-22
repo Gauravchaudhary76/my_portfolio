@@ -20,6 +20,7 @@ export function Hero({ onDownloadResume, onScrollToElement }: HeroProps) {
   const [displayText, setDisplayText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
   const [typingSpeed, setTypingSpeed] = useState(100);
+  const [heroVisual, setHeroVisual] = useState<"ascii" | "3d">("ascii");
 
   useEffect(() => {
     let timer: NodeJS.Timeout;
@@ -127,9 +128,69 @@ export function Hero({ onDownloadResume, onScrollToElement }: HeroProps) {
           </div>
         </div>
 
-        {/* Right column: Interactive 3D Developer Avatar (5/12 width) */}
-        <div className="lg:col-span-5 w-full flex items-center justify-center bg-slate-950/20 rounded-xl overflow-hidden border border-slate-900/50 hover:border-cyan-500/20 hover:shadow-[0_0_30px_rgba(6,182,212,0.05)] transition-all duration-500">
-          <ThreeAvatar />
+        {/* Right column: ASCII Video Showcase / Interactive 3D Avatar (5/12 width) */}
+        <div className="lg:col-span-5 w-full flex flex-col bg-[#03060c]/90 rounded-xl overflow-hidden border border-slate-800/90 hover:border-cyan-500/30 hover:shadow-[0_0_35px_rgba(6,182,212,0.12)] transition-all duration-500">
+          {/* Terminal-style frame header */}
+          <div className="flex items-center justify-between px-3.5 py-2 border-b border-slate-800/80 bg-slate-950/80 font-mono text-[10px]">
+            <div className="flex items-center gap-2">
+              <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+              <span className="text-slate-300 font-bold tracking-wider uppercase">
+                {heroVisual === "ascii" ? "ASCII_FEED // LIVE" : "THREE_CORE // INTERACTIVE"}
+              </span>
+            </div>
+            <div className="flex items-center gap-1 bg-slate-900/90 p-0.5 rounded-md border border-slate-800">
+              <button
+                type="button"
+                onClick={() => setHeroVisual("ascii")}
+                className={`px-2 py-0.5 rounded text-[9px] font-bold tracking-wider transition-colors cursor-pointer ${
+                  heroVisual === "ascii"
+                    ? "bg-cyan-500/20 text-cyan-300 border border-cyan-500/30"
+                    : "text-slate-400 hover:text-slate-200"
+                }`}
+              >
+                ASCII
+              </button>
+              <button
+                type="button"
+                onClick={() => setHeroVisual("3d")}
+                className={`px-2 py-0.5 rounded text-[9px] font-bold tracking-wider transition-colors cursor-pointer ${
+                  heroVisual === "3d"
+                    ? "bg-purple-500/20 text-purple-300 border border-purple-500/30"
+                    : "text-slate-400 hover:text-slate-200"
+                }`}
+              >
+                3D
+              </button>
+            </div>
+          </div>
+
+          {/* Viewport */}
+          <div className="relative w-full aspect-square sm:aspect-[4/3] lg:aspect-square flex items-center justify-center bg-[#020409] overflow-hidden">
+            {heroVisual === "ascii" ? (
+              <>
+                <video
+                  src="/ascii-hero.mp4"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  aria-label="Animated ASCII developer showcase"
+                  className="w-full h-full object-cover"
+                />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#020409]/70 via-transparent to-[#020409]/25" />
+                <div className="pointer-events-none absolute bottom-2.5 left-3 right-3 flex items-center justify-between font-mono text-[9px] text-slate-400">
+                  <span className="px-2 py-0.5 rounded bg-slate-950/80 border border-slate-800/80 text-cyan-300">
+                    SIGNAL: 100%
+                  </span>
+                  <span className="px-2 py-0.5 rounded bg-slate-950/80 border border-slate-800/80 text-emerald-400">
+                    LOOP // 60FPS
+                  </span>
+                </div>
+              </>
+            ) : (
+              <ThreeAvatar />
+            )}
+          </div>
         </div>
       </div>
     </div>
