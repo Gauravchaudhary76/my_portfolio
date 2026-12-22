@@ -165,7 +165,7 @@ export function Hero({ onDownloadResume, onScrollToElement }: HeroProps) {
           </div>
 
           {/* Viewport */}
-          <div className="relative w-full aspect-square sm:aspect-[4/3] lg:aspect-square flex items-center justify-center bg-[#020409] overflow-hidden">
+          <div className="relative w-full aspect-[4/3] flex items-center justify-center bg-black overflow-hidden">
             {heroVisual === "ascii" ? (
               <>
                 <video
@@ -175,9 +175,9 @@ export function Hero({ onDownloadResume, onScrollToElement }: HeroProps) {
                   muted
                   playsInline
                   aria-label="Animated ASCII developer showcase"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain brightness-125 contrast-110"
                 />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#020409]/70 via-transparent to-[#020409]/25" />
+                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-[#020409]/60 to-transparent" />
                 <div className="pointer-events-none absolute bottom-2.5 left-3 right-3 flex items-center justify-between font-mono text-[9px] text-slate-400">
                   <span className="px-2 py-0.5 rounded bg-slate-950/80 border border-slate-800/80 text-cyan-300">
                     SIGNAL: 100%
