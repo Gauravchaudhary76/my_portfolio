@@ -38,6 +38,92 @@ export const PROJECTS: Project[] = [
     accent: "purple"
   },
   {
+    id: "pocket-desk",
+    title: "PocketDesk",
+    subtitle: "Low-Latency WebRTC Remote Desktop Platform",
+    description: "Secure, low-latency remote access platform to view, control, and manage Windows 10/11 desktops from mobile and web browsers via WebRTC.",
+    bullets: [
+      "Engineered peer-to-peer WebRTC media and data channels for responsive remote desktop streaming and input forwarding.",
+      "Built cross-platform client controls for mouse, keyboard, and session management across mobile and desktop viewports.",
+      "Implemented encrypted session pairing and connection state diagnostics for reliable remote workflows."
+    ],
+    tags: ["TypeScript", "WebRTC", "React", "Node.js", "Windows 10/11"],
+    highlight: "REALTIME STREAMING",
+    highlightLabel: "P2P WEBRTC",
+    github: "https://github.com/Gauravchaudhary76/PocketDesk",
+    imageAlt: "PocketDesk remote desktop streaming console",
+    accent: "cyan"
+  },
+  {
+    id: "citelens-hai",
+    title: "CiteLens HAI",
+    subtitle: "Explainable Mini RAG & Citation Workbench",
+    description: "Explainable Retrieval-Augmented Generation workbench featuring MMR diversity, Cohere reranking, confidence-gated refusal, and inline citations.",
+    bullets: [
+      "Implemented Maximal Marginal Relevance (MMR) retrieval paired with Cohere reranking to balance relevance and source diversity.",
+      "Added confidence-gated refusal logic so unsupported queries abstain instead of hallucinating answers.",
+      "Built inline source citation highlighting and chunk inspection for transparent answer verification."
+    ],
+    tags: ["JavaScript", "RAG", "Cohere Rerank", "MMR", "Vercel"],
+    highlight: "GROUNDED CITATIONS",
+    highlightLabel: "EXPLAINABLE RAG",
+    github: "https://github.com/Gauravchaudhary76/citelens-hai",
+    demo: "https://citelens-hai.vercel.app",
+    imageAlt: "CiteLens HAI explainable RAG citation workbench",
+    accent: "green"
+  },
+  {
+    id: "single-click-assistant",
+    title: "Single-Click Assistant",
+    subtitle: "Eye-Blink Controlled Assistive Communication",
+    description: "Offline-first eye-blink controlled assistive communication and caregiver safety system built with MediaPipe, OpenCV, FastAPI, and React.",
+    bullets: [
+      "Tracked eye-aspect-ratio blink gestures in real time using MediaPipe and OpenCV for hands-free selection.",
+      "Built an offline-first FastAPI backend and React communication board for instant phrase triggering and caregiver alerts.",
+      "Designed adaptive dwell and blink thresholds to minimize false triggers during sustained use."
+    ],
+    tags: ["TypeScript", "React", "FastAPI", "MediaPipe", "OpenCV"],
+    highlight: "OFFLINE-FIRST",
+    highlightLabel: "ASSISTIVE AI",
+    github: "https://github.com/Gauravchaudhary76/single-click-assistant",
+    imageAlt: "Single-Click Assistant eye-blink communication interface",
+    accent: "purple"
+  },
+  {
+    id: "criminal-face-recognition",
+    title: "Criminal Face Recognition",
+    subtitle: "Eigenfaces & 3D Feature-Space Identification",
+    description: "Java face recognition system using Turk & Pentland eigenfaces, k-NN classification, and an interactive Swing 3D feature-space UI.",
+    bullets: [
+      "Implemented PCA-based Turk & Pentland eigenfaces for compact facial feature extraction and projection.",
+      "Built k-NN classification pipelines to match probe faces against enrolled identity records.",
+      "Created an interactive Java Swing 3D feature-space visualization to inspect eigenface clusters."
+    ],
+    tags: ["Java", "Swing", "PCA / Eigenfaces", "k-NN", "Computer Vision"],
+    highlight: "PCA + k-NN",
+    highlightLabel: "BIOMETRIC ENGINE",
+    github: "https://github.com/Gauravchaudhary76/criminalfacerecognition",
+    imageAlt: "Criminal Face Recognition Swing 3D feature-space UI",
+    accent: "amber"
+  },
+  {
+    id: "travel-memories",
+    title: "Travel Memories",
+    subtitle: "Interactive Travel Photo Gallery Web App",
+    description: "Responsive interactive travel photo gallery web app with localStorage persistence, photo viewer modal, and inline editing support.",
+    bullets: [
+      "Built a responsive gallery layout with interactive photo viewer modal and keyboard-friendly navigation.",
+      "Persisted user-added memories, captions, and edits locally using browser localStorage.",
+      "Structured lightweight vanilla HTML, CSS, and JavaScript components for instant static hosting."
+    ],
+    tags: ["HTML", "CSS", "JavaScript", "localStorage"],
+    highlight: "PERSISTENT GALLERY",
+    highlightLabel: "STATIC WEB APP",
+    github: "https://github.com/Gauravchaudhary76/Travel_Memories",
+    imageAlt: "Travel Memories responsive photo gallery",
+    accent: "cyan"
+  },
+  {
     id: "telecom-vsp",
     title: "VHF Base Signal Optimization",
     subtitle: "Industrial SCADA & Wireless Telecom Networks",
@@ -170,7 +256,7 @@ export const STAT_METRICS: StatMetric[] = [
   {
     id: "projects",
     label: "Projects Crafted",
-    value: 6,
+    value: 8,
     suffix: "+",
     color: "text-purple-400 border-purple-500/20 bg-purple-500/5"
   },

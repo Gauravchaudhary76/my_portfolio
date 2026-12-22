@@ -98,6 +98,106 @@ export function Projects() {
       );
     }
 
+    if (id === "pocket-desk") {
+      return (
+        <div className="h-44 w-full bg-[#03060c] border border-slate-800/80 rounded-lg p-3 relative overflow-hidden font-mono text-[9px] text-cyan-400 flex flex-col justify-between">
+          <div className="flex items-center justify-between border-b border-slate-900 pb-1 text-slate-500">
+            <span>[WEBRTC_PEER::POCKET_DESK]</span>
+            <Monitor className="w-3 h-3 text-cyan-400 animate-pulse" />
+          </div>
+          <div className="space-y-1.5 my-2 text-slate-400">
+            <div className="flex justify-between"><span>SIGNALING:</span><span className="text-emerald-400">CONNECTED</span></div>
+            <div className="flex justify-between"><span>VIDEO_CODEC:</span><span className="text-cyan-300">H264 / 60FPS</span></div>
+            <div className="flex justify-between"><span>INPUT_CHANNEL:</span><span className="text-emerald-400">ENCRYPTED</span></div>
+          </div>
+          <div className="flex items-center justify-between border-t border-slate-900 pt-1 text-[8px] text-slate-500">
+            <span>RTT: <strong className="text-emerald-400">18ms</strong></span>
+            <span>HOST: <strong className="text-cyan-400">WIN11</strong></span>
+          </div>
+        </div>
+      );
+    }
+
+    if (id === "citelens-hai") {
+      return (
+        <div className="h-44 w-full bg-[#03060c] border border-slate-800/80 rounded-lg p-3 relative overflow-hidden font-mono text-[9px] text-emerald-400 flex flex-col justify-between">
+          <div className="flex items-center justify-between border-b border-slate-900 pb-1 text-slate-500">
+            <span>[CITELENS_HAI::RAG_GATE]</span>
+            <Sliders className="w-3 h-3 text-emerald-400" />
+          </div>
+          <div className="space-y-1.5 my-2 text-slate-400">
+            <div className="flex justify-between"><span>MMR_DIVERSITY:</span><span className="text-emerald-400">λ = 0.70</span></div>
+            <div className="flex justify-between"><span>RERANKER:</span><span className="text-cyan-300">COHERE v3</span></div>
+            <div className="flex justify-between"><span>REFUSAL_GATE:</span><span className="text-emerald-400">VERIFIED [1][2]</span></div>
+          </div>
+          <div className="flex items-center justify-between border-t border-slate-900 pt-1 text-[8px] text-slate-500">
+            <span>CONFIDENCE: <strong className="text-emerald-400">0.94</strong></span>
+            <span>CITATIONS: <strong className="text-emerald-300">INLINE</strong></span>
+          </div>
+        </div>
+      );
+    }
+
+    if (id === "single-click-assistant") {
+      return (
+        <div className="h-44 w-full bg-[#03060c] border border-slate-800/80 rounded-lg p-3 relative overflow-hidden font-mono text-[9px] text-purple-400 flex flex-col justify-between">
+          <div className="flex items-center justify-between border-b border-slate-900 pb-1 text-slate-500">
+            <span>[MEDIAPIPE::BLINK_CTRL]</span>
+            <Activity className="w-3 h-3 text-purple-400 animate-pulse" />
+          </div>
+          <div className="space-y-1.5 my-2 text-slate-400">
+            <div className="flex justify-between"><span>EYE_EAR:</span><span className="text-purple-300">0.19 (TRIGGER)</span></div>
+            <div className="flex justify-between"><span>BACKEND:</span><span className="text-emerald-400">FASTAPI LOCAL</span></div>
+            <div className="flex justify-between"><span>CAREGIVER_ALERT:</span><span className="text-amber-300">READY</span></div>
+          </div>
+          <div className="flex items-center justify-between border-t border-slate-900 pt-1 text-[8px] text-slate-500">
+            <span>MODE: <strong className="text-emerald-400">OFFLINE</strong></span>
+            <span>UI: <strong className="text-purple-400">1-CLICK</strong></span>
+          </div>
+        </div>
+      );
+    }
+
+    if (id === "criminal-face-recognition") {
+      return (
+        <div className="h-44 w-full bg-[#03060c] border border-slate-800/80 rounded-lg p-3 relative overflow-hidden font-mono text-[9px] text-amber-400 flex flex-col justify-between">
+          <div className="flex items-center justify-between border-b border-slate-900 pb-1 text-slate-500">
+            <span>[EIGENFACES::PCA_KNN]</span>
+            <Code className="w-3 h-3 text-amber-400" />
+          </div>
+          <div className="space-y-1.5 my-2 text-slate-400">
+            <div className="flex justify-between"><span>BASIS:</span><span className="text-amber-300">TURK-PENTLAND</span></div>
+            <div className="flex justify-between"><span>CLASSIFIER:</span><span className="text-emerald-400">k-NN (k=3)</span></div>
+            <div className="flex justify-between"><span>PROJECTION:</span><span className="text-cyan-300">SWING 3D</span></div>
+          </div>
+          <div className="flex items-center justify-between border-t border-slate-900 pt-1 text-[8px] text-slate-500">
+            <span>RUNTIME: <strong className="text-amber-400">JAVA</strong></span>
+            <span>SPACE: <strong className="text-amber-300">3D PCA</strong></span>
+          </div>
+        </div>
+      );
+    }
+
+    if (id === "travel-memories") {
+      return (
+        <div className="h-44 w-full bg-[#03060c] border border-slate-800/80 rounded-lg p-3 relative overflow-hidden font-mono text-[9px] text-cyan-400 flex flex-col justify-between">
+          <div className="flex items-center justify-between border-b border-slate-900 pb-1 text-slate-500">
+            <span>[GALLERY::LOCALSTORAGE]</span>
+            <ExternalLink className="w-3 h-3 text-cyan-400" />
+          </div>
+          <div className="grid grid-cols-3 gap-1.5 my-2 h-14">
+            <div className="rounded bg-cyan-500/15 border border-cyan-500/30" />
+            <div className="rounded bg-emerald-500/15 border border-emerald-500/30" />
+            <div className="rounded bg-purple-500/15 border border-purple-500/30" />
+          </div>
+          <div className="flex items-center justify-between border-t border-slate-900 pt-1 text-[8px] text-slate-500">
+            <span>MODAL: <strong className="text-cyan-300">ACTIVE</strong></span>
+            <span>STORE: <strong className="text-emerald-400">LOCAL</strong></span>
+          </div>
+        </div>
+      );
+    }
+
     // RINL VSP
     return (
       <div className="h-44 w-full bg-[#03060c] border border-slate-800/80 rounded-lg p-3 relative overflow-hidden font-mono text-[9px] text-emerald-400 flex flex-col justify-between">
