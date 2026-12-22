@@ -165,7 +165,7 @@ export function Hero({ onDownloadResume, onScrollToElement }: HeroProps) {
           </div>
 
           {/* Viewport */}
-          <div className="relative w-full aspect-[4/3] flex items-center justify-center bg-black overflow-hidden">
+          <div className="relative w-full h-[340px] sm:h-[420px] lg:h-[460px] flex items-center justify-center bg-black overflow-hidden">
             {heroVisual === "ascii" ? (
               <>
                 <video
